@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://greenbiomancer.github.io/monster-hunter-wilds-save-editor/sitemap.xml

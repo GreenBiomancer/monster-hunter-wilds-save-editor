@@ -1,0 +1,16 @@
+monster-hunter-wilds-save-editor
+monster-hunter
+hunter-wilds
+wilds-save
+save-editor
+monster-hunter-wilds
+hunter-wilds-save
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+export-list
+monster-hunter-wilds-windows
+monster-hunter-wilds-tool
+monster-hunter-wilds-config-editor
